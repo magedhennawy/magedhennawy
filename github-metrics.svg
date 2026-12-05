@@ -219,10 +219,10 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="259.64192906473136" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="259.64192906473136" y="0" width="128.65983846423973" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="388.3017675289711" y="0" width="44.87369776425143" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="433.17546529322254" y="0" width="26.824534706777477" height="8" fill="#41b883"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="255.73168335393552" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="255.73168335393552" y="0" width="133.18166916800254" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="388.91335252193807" y="0" width="44.66609421665078" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="433.5794467385888" y="0" width="26.420553261411154" height="8" fill="#41b883"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -234,7 +234,7 @@
                                 TypeScript
                             </div>
                             <small>
-                                <div>56.44%</div>
+                                <div>55.59%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -245,7 +245,7 @@
                                 JavaScript
                             </div>
                             <small>
-                                <div>9.76%</div>
+                                <div>9.71%</div>
                             </small>
                         </div>
                     </section>
@@ -258,7 +258,7 @@
                                 Python
                             </div>
                             <small>
-                                <div>27.97%</div>
+                                <div>28.95%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -269,7 +269,7 @@
                                 Vue
                             </div>
                             <small>
-                                <div>5.83%</div>
+                                <div>5.74%</div>
                             </small>
                         </div>
                     </section>
@@ -2295,7 +2295,7 @@
             </section>
             <footer>
                 <span>These metrics include private contributions</span>
-                <span>Last updated 5 Dec 2026, 22:01:12  with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 5 Dec 2026, 23:01:11  with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
